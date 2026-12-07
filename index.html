@@ -15,6 +15,8 @@
       href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    <script src="js/theme.js"></script>
     <link rel="stylesheet" href="css/styles.css" />
     <script src="js/main.js" defer></script>
   </head>
@@ -31,7 +33,10 @@
         aria-controls="primary-navigation"
       >
         <span class="menu-toggle-label">Menu</span>
-        <span class="menu-toggle-icon" aria-hidden="true"></span>
+        <span class="menu-toggle-icon" aria-hidden="true">
+          <span class="material-icon menu-icon-open">menu</span>
+          <span class="material-icon menu-icon-close">close</span>
+        </span>
       </button>
       <nav
         class="site-nav"
@@ -43,30 +48,35 @@
         <a href="index.html#full">Full case studies</a>
         <a href="videos.html">Videos</a>
         <a href="pinterest.html">Pinterest</a>
-        <a href="index.html#services">Services</a>
         <a href="index.html#process">Process</a>
-        <a href="index.html#about">About</a>
-        <a href="index.html#contact">Contact</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <button class="theme-toggle" type="button" role="switch" aria-checked="false" aria-label="Dark mode" title="Switch to dark mode">
+          <span class="theme-toggle-knob" aria-hidden="true">
+            <span class="theme-toggle-icon theme-icon-light">light_mode</span>
+            <span class="theme-toggle-icon theme-icon-dark">dark_mode</span>
+          </span>
+        </button>
       </nav>
     </header>
 
     <main id="main">
       <section class="hero section-shell" id="top" aria-labelledby="hero-title">
         <div class="hero-copy">
-          <p class="eyebrow">Multidisciplinary creative designer</p>
-          <h1 id="hero-title">Brands people recognise and remember.</h1>
+          <p class="eyebrow">Brand &amp; graphic designer · Lagos, Nigeria</p>
+          <h1 id="hero-title">Thoughtful design that makes brands memorable.</h1>
           <p class="hero-intro">
-            I’m <strong>Tobi Miracle</strong>, a brand and creative graphic
-            designer. I build identities, campaign visuals and design systems
-            that help businesses look as good as they are. Explore selected
-            projects, from first brief to final result.
+            I’m <strong>Tobi Miracle</strong>, a Lagos-based brand and graphic
+            designer. Since 2020, I’ve turned ideas into clear visual identities
+            and campaign assets for print and digital, helping brands communicate
+            with purpose.
           </p>
           <div class="hero-actions">
             <a class="button button-light" href="work.html"
-              >See all work <span aria-hidden="true">↗</span></a
+              >See all work <span class="material-icon" aria-hidden="true">arrow_outward</span></a
             >
-            <a class="button button-dark" href="https://wa.me/message/BDM64GPAIBBPG1" target="_blank" rel="noopener noreferrer"
-              >Start a project <span aria-hidden="true">↗</span></a
+            <a class="button button-dark" href="contact.html"
+              >Get in touch <span class="material-icon" aria-hidden="true">arrow_outward</span></a
             >
           </div>
         </div>
@@ -139,7 +149,7 @@
           </div>
         </div>
         <div class="section-shell gallery-view-all">
-          <a class="text-button" href="gallery.html">View the full gallery <span aria-hidden="true">↗</span></a>
+          <a class="text-button" href="gallery.html">View the full gallery <span class="material-icon" aria-hidden="true">arrow_outward</span></a>
         </div>
       </section>
 
@@ -345,7 +355,7 @@
           </article>
         </div>
         <a class="text-button all-work-link" href="work.html"
-          >Explore all work <span aria-hidden="true">↗</span></a
+          >Explore all work <span class="material-icon" aria-hidden="true">arrow_outward</span></a
         >
       </section>
 
@@ -372,7 +382,7 @@
             <a
               class="text-button"
               href="case-study.html?project=brand-project-one"
-              >View case study <span aria-hidden="true">↗</span></a
+              >View case study <span class="material-icon" aria-hidden="true">arrow_outward</span></a
             >
           </article>
           <article class="case-card">
@@ -385,7 +395,7 @@
             <a
               class="text-button"
               href="case-study.html?project=brand-project-two"
-              >View case study <span aria-hidden="true">↗</span></a
+              >View case study <span class="material-icon" aria-hidden="true">arrow_outward</span></a
             >
           </article>
           <article class="case-card">
@@ -398,7 +408,7 @@
             <a
               class="text-button"
               href="case-study.html?project=brand-project-three"
-              >View case study <span aria-hidden="true">↗</span></a
+              >View case study <span class="material-icon" aria-hidden="true">arrow_outward</span></a
             >
           </article>
           <article class="case-card">
@@ -411,7 +421,7 @@
             <a
               class="text-button"
               href="case-study.html?project=brand-project-four"
-              >View case study <span aria-hidden="true">↗</span></a
+              >View case study <span class="material-icon" aria-hidden="true">arrow_outward</span></a
             >
           </article>
         </div>
@@ -449,7 +459,7 @@
             </video>
           </article>
         </div>
-        <a class="text-button video-view-all" href="videos.html">View all videos <span aria-hidden="true">↗</span></a>
+        <a class="text-button video-view-all" href="videos.html">View all videos <span class="material-icon" aria-hidden="true">arrow_outward</span></a>
       </section>
 
       <section
@@ -470,73 +480,35 @@
               <img src="https://i.pinimg.com/736x/c0/3b/f8/c03bf8f97fbf7f46e17cdc74e8765142.jpg" alt="" loading="lazy">
               <span class="pinterest-preview-tag">Pinterest board</span>
             </span>
-            <span class="pinterest-preview-copy"><span class="eyebrow">Church &amp; ministry</span><strong>Church Flyer Design</strong><span>Explore board <span aria-hidden="true">↗</span></span></span>
+            <span class="pinterest-preview-copy"><span class="eyebrow">Church &amp; ministry</span><strong>Church Flyer Design</strong><span>Explore board <span class="material-icon" aria-hidden="true">arrow_outward</span></span></span>
           </a>
           <a class="pinterest-preview-card" href="pinterest.html#flyer-designs" aria-label="Explore the Flyer Designs Pinterest board">
             <span class="pinterest-preview-image">
               <img src="https://i.pinimg.com/736x/2a/14/92/2a1492d28935367b2d797c1361ef23bc.jpg" alt="" loading="lazy">
               <span class="pinterest-preview-tag">Pinterest board</span>
             </span>
-            <span class="pinterest-preview-copy"><span class="eyebrow">Campaign visuals</span><strong>Flyer Designs</strong><span>Explore board <span aria-hidden="true">↗</span></span></span>
+            <span class="pinterest-preview-copy"><span class="eyebrow">Campaign visuals</span><strong>Flyer Designs</strong><span>Explore board <span class="material-icon" aria-hidden="true">arrow_outward</span></span></span>
           </a>
           <a class="pinterest-preview-card" href="pinterest.html#tsbg-works" aria-label="Explore the TSBG Works Pinterest board">
             <span class="pinterest-preview-image">
               <img src="https://i.pinimg.com/736x/c5/96/18/c5961876bb8cbfd1ee06d56b4d24757d.jpg" alt="" loading="lazy">
               <span class="pinterest-preview-tag">Pinterest board</span>
             </span>
-            <span class="pinterest-preview-copy"><span class="eyebrow">Selected work</span><strong>TSBG Works</strong><span>Explore board <span aria-hidden="true">↗</span></span></span>
+            <span class="pinterest-preview-copy"><span class="eyebrow">Selected work</span><strong>TSBG Works</strong><span>Explore board <span class="material-icon" aria-hidden="true">arrow_outward</span></span></span>
           </a>
           <a class="pinterest-preview-card" href="pinterest.html#social" aria-label="Explore the Social Pinterest board">
             <span class="pinterest-preview-image">
               <img src="https://i.pinimg.com/736x/97/29/ec/9729ec89cbf00b8e1492fc3142cadae7.jpg" alt="" loading="lazy">
               <span class="pinterest-preview-tag">Pinterest board</span>
             </span>
-            <span class="pinterest-preview-copy"><span class="eyebrow">Brand &amp; social</span><strong>Social</strong><span>Explore board <span aria-hidden="true">↗</span></span></span>
+            <span class="pinterest-preview-copy"><span class="eyebrow">Brand &amp; social</span><strong>Social</strong><span>Explore board <span class="material-icon" aria-hidden="true">arrow_outward</span></span></span>
           </a>
         </div>
         <a
           class="text-button"
           href="pinterest.html"
-          >View all Pinterest boards <span aria-hidden="true">↗</span></a
+          >View all Pinterest boards <span class="material-icon" aria-hidden="true">arrow_outward</span></a
         >
-      </section>
-
-      <section
-        class="section-block section-shell"
-        id="services"
-        aria-labelledby="services-title"
-      >
-        <div class="section-heading">
-          <div>
-            <p class="eyebrow">Ways I can help</p>
-            <h2 id="services-title">Services</h2>
-          </div>
-          <p>Clear services help the right clients self-select.</p>
-        </div>
-        <div class="service-grid">
-          <article class="service-card">
-            <span class="service-number">01</span>
-            <h3>Brand identity</h3>
-            <p>
-              Strategy, logos, colour, typography, voice and brand guidelines.
-            </p>
-          </article>
-          <article class="service-card">
-            <span class="service-number">02</span>
-            <h3>Graphic design</h3>
-            <p>
-              Campaigns, social content, print, packaging, presentations and
-              editorial.
-            </p>
-          </article>
-          <article class="service-card">
-            <span class="service-number">03</span>
-            <h3>Design systems</h3>
-            <p>
-              Templates and practical rules that help your team stay consistent.
-            </p>
-          </article>
-        </div>
       </section>
 
       <section
@@ -597,80 +569,51 @@
         </div>
         <div class="about-copy">
           <p class="eyebrow">A little about me</p>
-          <h2 id="about-title">About me</h2>
+          <h2 id="about-title">Design with clarity and intention.</h2>
           <p>
-            I’m a commercially minded brand and communications designer who
-            helps organisations turn their ideas into clear, memorable visual
-            identities. I work across strategy, visual storytelling and
-            digital-first campaigns to create design that feels considered and
-            works in the real world.
+            I’m a graphic and brand designer with experience building
+            consistent identities and visual stories across a range of
+            industries. I work with creative and communications teams to make
+            ideas clear, useful and memorable.
           </p>
           <p class="tools-list">
-            <strong>Tools:</strong> Photoshop, Illustrator, After Effects,
-            Figma, Canva and more.
+            <strong>Based in:</strong> Lagos, Nigeria
           </p>
-          <div class="social-links" aria-label="Social profiles">
-            <a href="https://instagram.com/" target="_blank" rel="noreferrer"
-              >Instagram <span aria-hidden="true">↗</span></a
-            >
-            <a href="https://linkedin.com/" target="_blank" rel="noreferrer"
-              >LinkedIn <span aria-hidden="true">↗</span></a
-            >
-            <a href="https://behance.net/" target="_blank" rel="noreferrer"
-              >Behance <span aria-hidden="true">↗</span></a
-            >
-            <a href="https://www.pinterest.com/the_shy_brand_guy/" target="_blank" rel="noreferrer"
-              >Pinterest <span aria-hidden="true">↗</span></a
-            >
-          </div>
+          <a class="text-button" href="about.html"
+            >More about Tobi <span class="material-icon" aria-hidden="true">arrow_outward</span></a
+          >
         </div>
       </section>
 
       <section
         class="contact-section section-shell"
-        id="contact"
-        aria-labelledby="contact-title"
+        aria-labelledby="home-contact-title"
       >
         <p class="eyebrow">Have a project in mind?</p>
-        <h2 id="contact-title">Have a brand that needs to stand out?</h2>
+        <h2 id="home-contact-title">Let’s make something meaningful.</h2>
         <p>
-          Tell me about your project, timeline and goals. I’ll be in touch soon.
+          Find my contact details and get in touch about a project or collaboration.
         </p>
         <div class="contact-actions">
-          <a class="button button-dark" href="https://wa.me/message/BDM64GPAIBBPG1" target="_blank" rel="noopener noreferrer"
-            >Send a message <span aria-hidden="true">↗</span></a
-          >
-          <a class="button button-light" href="mailto:tobimiracle0@gmail.com"
-            >Email me <span aria-hidden="true">↗</span></a
+          <a class="button button-dark" href="contact.html"
+            >Contact me <span class="material-icon" aria-hidden="true">arrow_outward</span></a
           >
         </div>
       </section>
     </main>
 
-    <section
-      class="spotify-section section-shell"
-      data-spotify-url="https://open.spotify.com/playlist/0T73zY4CwpzGf2rZmyJ25p?si=99b8d80d624f4ff6"
-      aria-labelledby="spotify-title"
-    >
-      <div>
-        <p class="eyebrow">Portfolio soundtrack</p>
-        <h2 id="spotify-title">While you explore</h2>
-        <p>Turn the sound on to play this Spotify playlist.</p>
-      </div>
+    <div class="spotify-audio" aria-hidden="true">
       <div
-        class="spotify-player"
-        role="region"
-        aria-label="Spotify portfolio playlist"
-      >
-        <div id="spotify-player"></div>
-      </div>
-    </section>
+        id="spotify-player"
+        data-spotify-url="https://open.spotify.com/playlist/0T73zY4CwpzGf2rZmyJ25p?si=99b8d80d624f4ff6"
+      ></div>
+    </div>
     <footer class="site-footer section-shell">
       <a class="wordmark" href="index.html#top">Tobi Miracle<span>.</span></a>
       <p>
         © <span id="current-year"></span> Tobi Miracle. All rights reserved.
       </p>
-      <a href="index.html#top">Back to top ↑</a>
+      <a href="index.html#top">Back to top <span class="material-icon" aria-hidden="true">arrow_upward</span></a>
     </footer>
   </body>
 </html>

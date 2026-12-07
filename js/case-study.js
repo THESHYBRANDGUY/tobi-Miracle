@@ -155,7 +155,7 @@ if (!project) {
   if (caseContent) caseContent.hidden = true;
   if (notFound) notFound.hidden = false;
 } else {
-  document.title = `${project.title} | Case Study | Your Name`;
+  document.title = `${project.title} | Case Study | Tobi Miracle`;
   document.querySelectorAll("[data-case]").forEach((element) => {
     const field = element.getAttribute("data-case");
     if (field && field in project) element.textContent = project[field];
@@ -176,7 +176,11 @@ if (!project) {
   const nextLink = document.querySelector(".next-case-link");
   if (nextLink) {
     nextLink.href = `case-study.html?project=${projectIds[(projectIndex + 1) % projectIds.length]}`;
-    nextLink.innerHTML = `Next: ${nextProject.title} <span aria-hidden="true">↗</span>`;
+    const arrow = document.createElement("span");
+    arrow.className = "material-icon";
+    arrow.setAttribute("aria-hidden", "true");
+    arrow.textContent = "arrow_outward";
+    nextLink.replaceChildren(document.createTextNode(`Next: ${nextProject.title} `), arrow);
   }
 }
 })();
