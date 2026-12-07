@@ -412,6 +412,7 @@ body.intro-active { overflow: hidden; }
 .case-gallery-item { min-height: clamp(230px, 32vw, 420px); background-color: var(--art-surface-4); }
 .case-gallery-item:nth-child(2) { background-color: var(--art-surface-5); }
 .case-gallery-wide { grid-column: 1 / -1; min-height: clamp(280px, 44vw, 540px); background-color: var(--art-surface-6); }
+.case-content .case-image-frame.is-fitted { min-height: 0; aspect-ratio: var(--case-image-ratio); }
 .case-closing { margin: clamp(84px, 12vw, 160px) auto; max-width: 800px; text-align: center; }
 .case-closing h2 { margin: 0 auto 27px; font-size: clamp(2.4rem, 5vw, 4.4rem); }
 .case-closing .eyebrow { margin-bottom: 17px; }

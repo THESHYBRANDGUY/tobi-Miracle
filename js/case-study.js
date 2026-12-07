@@ -1,148 +1,116 @@
 (() => {
 const caseStudies = {
-  "brand-project-one": {
-    title: "Brand project one",
+  "vantage-forum": {
+    title: "Vantage Forum",
+    category: "Event identity",
+    client: "Client",
+    services: "Event identity, campaign design, event collateral",
+    year: "2026",
+    role: "Visual identity and event design",
+    summary: "A relaunch and summit identity built to communicate leadership, progress and marketplace impact.",
+    brief: "Create a connected visual system for Vantage Forum’s formal relaunch and 2026 Innovation Summit, carrying its marketplace-leadership message across promotion and event touchpoints.",
+    challenge: "Give a professional leadership event an energetic presence while keeping speaker, date, venue and registration details clear across large and small formats.",
+    audience: "Forum attendees, speakers and marketplace-focused professionals looking for ideas, connection and leadership insight.",
+    strategy: "Pair the rising-chart and arrow mark with bright cyan and orange, then repeat the same clear information hierarchy across speaker graphics, registration artwork and venue materials.",
+    concept: "The upward-moving mark signals progress. Confident headlines, open layouts and contrasting colour panels make the summit information easy to scan.",
+    identity: "A bright cyan, orange and white palette, a rising-chart symbol and bold, direct typography create a consistent system for the relaunch and summit.",
+    outcome: "The supplied artwork extends the identity from the relaunch announcement to summit promotion, speaker graphics, registration, ID cards, banners and LED displays.",
+    deliverables: ["Relaunch and summit campaign artwork", "Speaker and registration graphics", "ID cards, banners and LED event artwork"],
+    closing: "A rising visual language for a forum focused on leadership and impact.",
+    images: {
+      hero: { src: "assets/images/case-studies/vantage-relaunch.jpg", alt: "Vantage Forum formal relaunch artwork in cyan, orange and white" },
+      context: { src: "assets/images/case-studies/vantage-summit.jpg", alt: "Vantage Forum Innovation Summit 2026 speaker and registration poster" },
+      logo: { src: "assets/images/case-studies/vantage-relaunch.jpg", alt: "Vantage Forum rising-chart and arrow logo" },
+      palette: { src: "assets/images/case-studies/vantage-summit.jpg", alt: "Vantage Forum summit artwork showing its cyan, orange and white palette" },
+      typography: { src: "assets/images/case-studies/vantage-rollup.jpg", alt: "Vantage Forum roll-up banner showing the identity in an event setting" },
+      "application-1": { src: "assets/images/case-studies/vantage-speaker.jpg", alt: "Vantage Forum speaker announcement and summit details" },
+      "application-2": { src: "assets/images/case-studies/vantage-id.jpg", alt: "Vantage Forum event identification badge" },
+      "application-3": { src: "assets/images/case-studies/vantage-led.jpg", alt: "Vantage Forum LED display artwork" }
+    }
+  },
+  "pitstop-camp-meeting": {
+    title: "Pit Stop: The Camp Meeting",
+    category: "Event identity",
+    client: "Client",
+    services: "Event identity, campaign design, print and digital collateral",
+    year: "2025",
+    role: "Identity and event design",
+    summary: "A high-energy event identity that frames the Camp Meeting as a moment to pause, renew and move forward.",
+    brief: "Develop a recognisable identity and promotional direction for Pit Stop: The Camp Meeting, a faith-centered gathering shaped around worship, prayer, teaching and fellowship.",
+    challenge: "Balance the speed and energy of the pit-stop metaphor with a welcoming message of spiritual renewal, while keeping the event recognizable across its materials.",
+    audience: "People gathering for worship, prayer, Bible teaching, fellowship and spiritual renewal.",
+    strategy: "Use the pit-stop idea as a metaphor for pausing and refuelling. A red, black and white palette, racing-inspired lettering and a streamlined car motif carry that idea through the visual system.",
+    concept: "The car silhouette and forward-leaning display type suggest movement; the strong red accent adds urgency and gives event artwork a consistent focal point.",
+    identity: "A bold wordmark, car silhouette, red/black/white palette and the A4 Speed Bold display face establish a distinctive event identity.",
+    outcome: "The supplied identity materials include logo variations, a colour direction, a display-type specimen and promotional artwork. No attendance or campaign results were provided.",
+    deliverables: ["Pit Stop event logo and variations", "Colour and display-typography direction", "Event and promotional artwork"],
+    closing: "A visual pit stop for gathering, renewal and the road ahead.",
+    images: {
+      hero: { src: "assets/images/case-studies/pitstop-logo.png", alt: "Pit Stop: The Camp Meeting white logo on a red field" },
+      context: { src: "assets/images/case-studies/pitstop-venue.png", alt: "Pit Stop event artwork presented on a large venue screen" },
+      logo: { src: "assets/images/case-studies/pitstop-logo.png", alt: "Pit Stop: The Camp Meeting wordmark with car silhouette" },
+      palette: { src: "assets/images/case-studies/pitstop-colour.png", alt: "Pit Stop colour-direction artwork" },
+      typography: { src: "assets/images/case-studies/pitstop-type.png", alt: "A4 Speed Bold display type specimen for Pit Stop" },
+      "application-1": { src: "assets/images/case-studies/pitstop-rationale.png", alt: "Pit Stop logo construction and visual rationale" },
+      "application-2": { src: "assets/images/case-studies/pitstop-style.png", alt: "Pit Stop visual-style presentation" },
+      "application-3": { src: "assets/images/case-studies/pitstop-venue.png", alt: "Pit Stop event artwork in a venue setting" }
+    }
+  },
+  midoman: {
+    title: "Midoman",
     category: "Brand identity",
-    client: "Client name placeholder",
-    services: "Brand strategy, visual identity",
-    year: "2026",
-    role: "Strategy, design and delivery",
-    summary: "A complete identity project shaped around a clear idea, a distinct visual language and the needs of its audience.",
-    brief: "Introduce the business and the opportunity. Outline what the client needed, who they needed to reach and what success would look like.",
-    challenge: "Describe how the brand needed to stand out in its category, and which audience or communication challenges the identity had to address.",
-    audience: "Add the audience insight that helped focus the work and make the visual direction relevant.",
-    strategy: "Set out the strategic idea and the positioning choices that gave the design a clear foundation.",
-    concept: "Explain the creative concept, its references and the tone it was designed to communicate.",
-    identity: "Show how the logo, colours, typography and supporting graphic elements form a consistent identity.",
-    outcome: "Summarise how the finished system meets the brief and how it can support the brand across its key touchpoints.",
-    deliverables: ["Primary logo and supporting marks", "Colour and typography system", "Brand applications and guidelines"],
-    closing: "A distinctive identity built to make the brand easier to recognise."
+    client: "Client",
+    services: "Brand identity, digital and campaign design",
+    year: "Not specified",
+    role: "Brand and communication design",
+    summary: "A blue-led marketplace identity built around secure payments and simpler online deals.",
+    brief: "The supplied messaging positions Midoman as a secure online marketplace, with a promise to protect payments and simplify deals.",
+    challenge: "Make security and ease of use feel clear and approachable while creating a consistent identity for digital experiences and promotional materials.",
+    audience: "People using online marketplaces who want a clearer, more secure way to complete transactions.",
+    strategy: "Lead with a confident blue palette, then use shield and keyhole imagery, rounded geometric forms and direct benefit-led headlines to reinforce trust and simplicity.",
+    concept: "Layered blue shapes create depth and recognition, while the shield, keyhole and transaction-focused copy make the security message visible across the applications.",
+    identity: "A geometric wordmark, a blue-led palette with contrasting accent colours, and bold sans-serif typography form the core visual system.",
+    outcome: "The supplied materials show the identity across web and app mockups, promotional ads, stationery and other brand applications. No performance results were provided.",
+    deliverables: ["Logo suite and identity elements", "Web/app and marketplace mockups", "Promotional ads and branded materials"],
+    closing: "A clear, confident identity for simpler online exchanges.",
+    images: {
+      hero: { src: "assets/images/case-studies/midoman-mockups.jpg", alt: "Midoman marketplace campaign mockups in a blue-led visual system" },
+      context: { src: "assets/images/case-studies/midoman-web.jpg", alt: "Midoman web identity mockup" },
+      logo: { src: "assets/images/case-studies/midoman-logo.png", alt: "Midoman blue logo" },
+      palette: { src: "assets/images/case-studies/midoman-promo.jpg", alt: "Midoman blue-led promotional identity and colour use" },
+      typography: { src: "assets/images/case-studies/midoman-type.jpg", alt: "Midoman campaign typography and headline system" },
+      "application-1": { src: "assets/images/case-studies/midoman-ad.png", alt: "Midoman secure marketplace promotional artwork" },
+      "application-2": { src: "assets/images/case-studies/midoman-application-2.jpg", alt: "Midoman brand application mockup" },
+      "application-3": { src: "assets/images/case-studies/midoman-application-3.jpg", alt: "Midoman digital marketplace application mockup" }
+    }
   },
-  "brand-project-two": {
-    title: "Brand project two",
-    category: "Brand identity",
-    client: "Client name placeholder",
-    services: "Brand identity, art direction",
-    year: "2026",
-    role: "Creative direction and design",
-    summary: "An identity refresh that gives a growing business a more confident and consistent way to show up.",
-    brief: "Describe why the client needed a refreshed identity, what had changed in the business and what the new brand needed to communicate.",
-    challenge: "Explain how the work balanced existing customer recognition with the need for a clearer, more ownable visual presence.",
-    audience: "Describe the customers the brand wanted to connect with and what matters most to them.",
-    strategy: "Outline the brand idea, positioning and creative principles that guided the refresh.",
-    concept: "Describe how the concept translates the strategy into a recognisable and flexible visual language.",
-    identity: "Introduce the core marks, colour palette, typography and graphic details that make the identity cohesive.",
-    outcome: "Explain how the new identity improves clarity and consistency across the brand's everyday communications.",
-    deliverables: ["Identity refresh and logo suite", "Art direction and visual assets", "Flexible brand-use guidance"],
-    closing: "A clearer, more confident brand system designed to grow with the business."
-  },
-  "brand-project-three": {
-    title: "Brand project three",
-    category: "Graphic design",
-    client: "Client name placeholder",
-    services: "Graphic design, art direction",
-    year: "2026",
-    role: "Concept, design and production",
-    summary: "A focused visual design project that brings a message forward and makes its key information easy to follow.",
-    brief: "Introduce the communication need, its audience and where the finished design would appear.",
-    challenge: "Describe the message hierarchy, format requirements and attention challenges the design needed to address.",
-    audience: "Explain who the work needed to reach and what they should understand or do next.",
-    strategy: "Describe the visual priorities and information structure established before design began.",
-    concept: "Explain the design direction, imagery and typography choices that bring the message together.",
-    identity: "Show the type, colour and graphic elements used to create a consistent visual treatment.",
-    outcome: "Summarise the delivered artwork and how it supports the communication goal across its intended formats.",
-    deliverables: ["Key campaign artwork", "Social and digital formats", "Production-ready design files"],
-    closing: "A clear visual story that gets the essential message noticed."
-  },
-  "brand-project-four": {
-    title: "Brand project four",
-    category: "Brand identity",
-    client: "Client name placeholder",
-    services: "Logo design, visual identity",
-    year: "2026",
-    role: "Research, concept and design",
-    summary: "A new visual identity that turns a promising idea into a practical and recognisable brand foundation.",
-    brief: "Describe the organisation, its ambitions and the essential pieces needed for its first identity system.",
-    challenge: "Explain how to establish a distinct look and feel while keeping the system useful across different sizes and contexts.",
-    audience: "Define the audience and the expectations the brand should meet in its first impression.",
-    strategy: "Describe the key brand attributes and design principles that shaped the identity.",
-    concept: "Explain the central visual idea and how it connects to the brand's purpose.",
-    identity: "Present the logo, colours, typography and supporting assets that make the identity usable and coherent.",
-    outcome: "Outline how the system equips the client to introduce the brand consistently across its first touchpoints.",
-    deliverables: ["Logo and alternate lockups", "Colour and typography palette", "Starter brand application set"],
-    closing: "A practical foundation for a brand's next chapter."
-  },
-  "campaign-project-one": {
-    title: "Campaign project one",
-    category: "Campaign",
-    client: "Client name placeholder",
-    services: "Campaign concept, graphic design",
-    year: "2026",
-    role: "Creative direction and design",
-    summary: "A campaign concept designed to make an event or offer feel clear, relevant and worth responding to.",
-    brief: "Describe the campaign goal, key message, audience and the formats required for launch.",
-    challenge: "Explain what needed to be communicated quickly and which competing messages had to be prioritised.",
-    audience: "Describe the people the campaign needed to reach and the action it should encourage.",
-    strategy: "Outline the central message, campaign hierarchy and approach for a consistent rollout.",
-    concept: "Describe the campaign idea, visual hook and how the creative connects across formats.",
-    identity: "Show the typography, palette, imagery and layout rules used to keep the campaign recognisable.",
-    outcome: "Summarise the campaign assets delivered and add performance outcomes when they are available.",
-    deliverables: ["Campaign key visual", "Social post and story formats", "Adaptable promotional templates"],
-    closing: "One clear campaign idea, carried consistently across every touchpoint."
-  },
-  "campaign-project-two": {
-    title: "Campaign project two",
-    category: "Graphic design",
-    client: "Client name placeholder",
-    services: "Editorial design, graphic design",
-    year: "2026",
-    role: "Layout, typography and production",
-    summary: "A visual storytelling project that gives its content a considered structure and an engaging presentation.",
-    brief: "Introduce the content and the reason it needed a new visual treatment or designed format.",
-    challenge: "Explain how the design needed to organise the information and keep it engaging for its readers.",
-    audience: "Describe who will read or use this work and how they are likely to encounter it.",
-    strategy: "Outline the content hierarchy, format decisions and editorial principles used to guide the design.",
-    concept: "Explain the layout concept and the role of typography, colour and image-making.",
-    identity: "Show the design components and repeatable layout elements that hold the work together.",
-    outcome: "Describe the finished publication or asset set and how its structure makes the content more accessible.",
-    deliverables: ["Editorial design system", "Designed page or content layouts", "Export-ready digital and print files"],
-    closing: "A thoughtful visual structure that lets the content speak."
-  },
-  "campaign-project-three": {
-    title: "Campaign project three",
-    category: "Campaign",
-    client: "Client name placeholder",
-    services: "Event campaign, promotional design",
-    year: "2026",
-    role: "Concept and campaign design",
-    summary: "An event promotion system that brings the atmosphere forward while keeping the practical details easy to find.",
-    brief: "Describe the event, its audience, and the details that promotional materials needed to communicate.",
-    challenge: "Explain how the design balanced event personality with the date, location, ticket or registration information.",
-    audience: "Outline who the event is for and what would make the experience compelling to them.",
-    strategy: "Describe the message order and creative direction used to make the event feel easy to understand and join.",
-    concept: "Explain the visual hook and how it expresses the event's energy across different formats.",
-    identity: "Show the campaign graphics, typography and palette that make each event asset feel related.",
-    outcome: "Summarise the promotional package and add attendance, reach or engagement results when available.",
-    deliverables: ["Event key visual", "Promotional social media assets", "Information and ticket graphics"],
-    closing: "An event identity that makes the experience feel real before it begins."
-  },
-  "campaign-project-four": {
-    title: "Campaign project four",
-    category: "Graphic design",
-    client: "Client name placeholder",
-    services: "Digital design, social media graphics",
-    year: "2026",
-    role: "Visual design and production",
-    summary: "A flexible set of digital graphics built to make repeated communication more consistent and distinctive.",
-    brief: "Describe the communication need, posting context and range of content the design system needed to support.",
-    challenge: "Explain how to maintain variety and legibility while giving different messages a recognisable visual thread.",
-    audience: "Describe who the content is for and the devices or channels where it will be seen.",
-    strategy: "Outline the content categories and design rules used to make the assets efficient to create and easy to recognise.",
-    concept: "Describe the visual approach and the components that allow the graphics to adapt to different messages.",
-    identity: "Show the reusable typography, colour, image and layout choices that define the graphic system.",
-    outcome: "Summarise the digital assets delivered and how the system supports future content creation.",
-    deliverables: ["Reusable social graphic templates", "Digital campaign artwork", "Asset export and usage notes"],
-    closing: "A flexible graphic system for consistent digital communication."
+  bluespectra: {
+    title: "BlueSpectra",
+    category: "Visual identity",
+    client: "Client",
+    services: "Visual identity, logo system, brand applications",
+    year: "Not specified",
+    role: "Visual identity design",
+    summary: "A focused identity system built around an angular mark, a distinctive wordmark and a flexible blue palette.",
+    brief: "Create a recognisable visual identity for BlueSpectra. The supplied materials focus on the logo, colour system, typography and brand applications; they do not specify an industry or service.",
+    challenge: "Keep the mark and wordmark clear across contrasting backgrounds while extending the identity into practical brand touchpoints.",
+    audience: "The intended audience is not specified in the supplied materials; the work is presented here as a visual identity system.",
+    strategy: "Build around a simple angular symbol and a custom-looking wordmark, then demonstrate the identity in light, dark and blue-led applications.",
+    concept: "Two rising geometric forms create a compact mark. Navy and vivid blue provide contrast, with the wordmark carrying the identity across wider layouts.",
+    identity: "The system combines an angular blue symbol, a distinctive wordmark, a navy/blue palette and consistent typography across light and dark treatments.",
+    outcome: "The supplied assets show the identity across logo variations, colour and type presentations, apparel and a billboard application. No business or performance claims were included.",
+    deliverables: ["Primary mark and wordmark variations", "Colour and typography presentations", "Apparel and billboard applications"],
+    closing: "A clear geometric mark, designed to work across the brand system.",
+    images: {
+      hero: { src: "assets/images/case-studies/bluespectra-wordmark.png", alt: "BlueSpectra wordmark on a light background" },
+      context: { src: "assets/images/case-studies/bluespectra-shirt.jpg", alt: "BlueSpectra logo applied to a polo shirt" },
+      logo: { src: "assets/images/case-studies/bluespectra-logo.png", alt: "BlueSpectra geometric symbol and wordmark" },
+      palette: { src: "assets/images/case-studies/bluespectra-palette.png", alt: "BlueSpectra colour palette presentation" },
+      typography: { src: "assets/images/case-studies/bluespectra-wordmark.png", alt: "BlueSpectra wordmark and letterform style" },
+      "application-1": { src: "assets/images/case-studies/bluespectra-dark.png", alt: "BlueSpectra white logo on a navy background" },
+      "application-2": { src: "assets/images/case-studies/bluespectra-variants.png", alt: "BlueSpectra logo shown on light and dark backgrounds" },
+      "application-3": { src: "assets/images/case-studies/bluespectra-billboard.jpg", alt: "BlueSpectra billboard with the supplied brand message" }
+    }
   }
 };
 
@@ -155,10 +123,33 @@ if (!project) {
   if (caseContent) caseContent.hidden = true;
   if (notFound) notFound.hidden = false;
 } else {
+  if (caseContent) caseContent.hidden = false;
+  if (notFound) notFound.hidden = true;
   document.title = `${project.title} | Case Study | Tobi Miracle`;
+  const description = document.querySelector('meta[name="description"]');
+  if (description) description.content = project.summary;
+
   document.querySelectorAll("[data-case]").forEach((element) => {
     const field = element.getAttribute("data-case");
     if (field && field in project) element.textContent = project[field];
+  });
+
+  document.querySelectorAll("[data-case-image]").forEach((element) => {
+    const slot = element.getAttribute("data-case-image");
+    const image = slot ? project.images[slot] : undefined;
+    if (image && element instanceof HTMLImageElement) {
+      const fitImageFrame = () => {
+        if (!element.naturalWidth || !element.naturalHeight) return;
+        const frame = element.closest(".case-image-frame");
+        if (!frame) return;
+        frame.style.setProperty("--case-image-ratio", `${element.naturalWidth} / ${element.naturalHeight}`);
+        frame.classList.add("is-fitted");
+      };
+      element.addEventListener("load", fitImageFrame, { once: true });
+      element.src = image.src;
+      element.alt = image.alt;
+      if (element.complete) fitImageFrame();
+    }
   });
 
   const deliverables = document.querySelector("[data-case-list='deliverables']");
@@ -172,10 +163,11 @@ if (!project) {
 
   const projectIds = Object.keys(caseStudies);
   const projectIndex = projectIds.indexOf(projectId);
-  const nextProject = caseStudies[projectIds[(projectIndex + 1) % projectIds.length]];
+  const nextProjectId = projectIds[(projectIndex + 1) % projectIds.length];
+  const nextProject = caseStudies[nextProjectId];
   const nextLink = document.querySelector(".next-case-link");
   if (nextLink) {
-    nextLink.href = `case-study.html?project=${projectIds[(projectIndex + 1) % projectIds.length]}`;
+    nextLink.href = `case-study.html?project=${nextProjectId}`;
     const arrow = document.createElement("span");
     arrow.className = "material-icon";
     arrow.setAttribute("aria-hidden", "true");
