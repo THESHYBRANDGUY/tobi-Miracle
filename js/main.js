@@ -3,6 +3,8 @@ const navigation = document.querySelector(".site-nav");
 const themeToggle = document.querySelector(".theme-toggle");
 const soundToggle = document.createElement("button");
 
+menuToggle?.setAttribute("aria-label", "Open navigation menu");
+
 function applyTheme(theme, savePreference = false) {
   document.documentElement.dataset.theme = theme;
   themeToggle?.setAttribute("aria-checked", String(theme === "dark"));
@@ -294,12 +296,14 @@ function scrollToTopImmediately() {
 
 function closeNavigation() {
   menuToggle?.setAttribute("aria-expanded", "false");
+  menuToggle?.setAttribute("aria-label", "Open navigation menu");
   navigation?.classList.remove("is-open");
 }
 
 menuToggle?.addEventListener("click", () => {
   const isExpanded = menuToggle.getAttribute("aria-expanded") === "true";
   menuToggle.setAttribute("aria-expanded", String(!isExpanded));
+  menuToggle.setAttribute("aria-label", isExpanded ? "Open navigation menu" : "Close navigation menu");
   navigation?.classList.toggle("is-open", !isExpanded);
 });
 

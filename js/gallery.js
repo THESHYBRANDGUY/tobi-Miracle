@@ -98,7 +98,10 @@
           return;
         }
 
-        pdfUrl.hash = "toolbar=0&navpanes=0&view=FitH";
+        const mobilePreview = window.matchMedia("(max-width: 760px)").matches;
+        pdfUrl.hash = mobilePreview
+          ? "toolbar=0&navpanes=0&view=Fit&zoom=page-fit"
+          : "toolbar=0&navpanes=0&view=FitH";
         pdfFrame.src = pdfUrl.href;
         pdfFrame.hidden = false;
         behanceContent.hidden = true;
